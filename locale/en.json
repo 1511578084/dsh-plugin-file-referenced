@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "File explorer sidebar",
+    "description": "Adds a collapsible workspace file tree docked beside the chat. Hover a file or folder and press its index button to insert an @file reference into the composer, so the agent can read it."
+  }
+}
